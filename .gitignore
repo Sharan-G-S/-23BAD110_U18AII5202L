@@ -1,0 +1,30 @@
+# R specific
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+
+# Power BI
+*.pbix.tmp

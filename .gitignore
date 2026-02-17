@@ -13,13 +13,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Output files
-*.pdf
-*.png
-*.jpg
-*.jpeg
-*.svg
-
 # Temporary files
 *~
 *.swp

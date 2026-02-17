@@ -118,19 +118,8 @@ Each experiment typically follows this workflow:
 7. **Export Results** - Save plots and generate reports
 
 
-## Project Guidelines
-
-- Keep datasets in the `Data/` folder
-- Save all generated plots in the `Figures/` folder
-- Document your analysis in the `Document/` folder
-- Keep scripts clean and reproducible
-- Use relative paths when possible
-
 ## Author 
 NAME: Sharan G S  
 Roll no: 23BAD110
 
----
-
-**Last Updated:** February 2026  
 **Course:** Exploratory Data Analysis Laboratory
